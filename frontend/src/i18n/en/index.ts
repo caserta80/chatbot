@@ -291,6 +291,9 @@ const translation = {
         },
         citeRetrievedContexts: 'Retrieved Context Citation',
         unsupported: 'Unsupported, Read-only',
+        loadingKnowledgeBases: 'Loading knowledge bases...',
+        failedToLoadKnowledgeBases:
+          'Failed to load knowledge bases. Please try again later.',
       },
       titleSubmenu: {
         edit: 'Edit',
@@ -962,9 +965,11 @@ How would you categorize this email?`,
       },
       advancedConfigration: {
         existingKnowledgeBaseId: {
-          label: 'ID for the Amazon Bedrock Knowledge Base',
+          label: 'Amazon Bedrock Knowledge Base ID',
           description:
-            'Please specify ID that your existing Amazon Bedrock knowledge base.',
+            'Select your existing Amazon Bedrock knowledge base.',
+          noKnowledgeBasesFound:
+            'No knowledge bases found in your account. Please create a knowledge base first.',
         },
         createDedicatedKnowledgeBase: {
           label: 'Create a dedicated Knowledge Base',
@@ -973,7 +978,7 @@ How would you categorize this email?`,
           label: 'Create a tenant in a shared Knowledge Base',
         },
         useExistingKnowledgeBase: {
-          label: 'Use your existing Knowledge Base',
+          label: 'Use an existing Knowledge Base',
         },
       },
     },
